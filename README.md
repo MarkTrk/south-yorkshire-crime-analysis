@@ -21,14 +21,14 @@ Tools: Power BI Desktop, DAX, Power Query (Folder connector, 36 monthly CSV file
 ## Dashboard Pages
 
 ### Page 1 - Overview
-![Overview](images/overview.png)
+![Overview](images/Overview.png)
 
 Around 424K recorded crimes over 36 months. The monthly trend is slowly 
 declining. Violence and sexual offences is the largest category with about 
 40% of all records. The page is interactive through a city slicer.
 
 ### Page 2 - City Comparison
-![City Comparison](images/city-comparison.png)
+![City Comparison](images/City-Comparison.png)
 
 The small multiples chart shows that the four boroughs have almost identical 
 crime type profiles, and their monthly trends move together. This suggests 
@@ -36,14 +36,14 @@ that crime levels are driven by regional factors, not local ones. The
 LSOA-level bubble map shows where crime concentrates within each borough.
 
 ### Page 3 - Per Capita
-![Per Capita](images/per-capita.png)
+![Per Capita](images/Per-Capita.png)
 
 Raw counts are not a fair comparison because Sheffield is much bigger than 
 the other boroughs, so this page normalises by population (crimes per 1,000 
 residents) and lists the three safest areas in the region. Clicking an area 
 shows its location on the map:
 
-![Cross-filtering demo](images/per-capita-cross-filter.png)
+![Cross-filtering demo](images/Per-Capita-Cross-Filter.png)
 
 ## Key Insights
 
