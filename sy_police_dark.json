@@ -1,0 +1,27 @@
+{
+  "name": "South Yorkshire Police Dark",
+  "dataColors": ["#22D3EE", "#60A5FA", "#F59E0B", "#34D399", "#A78BFA", "#F472B6", "#FBBF24", "#94A3B8"],
+  "background": "#131720",
+  "foreground": "#E7EAEE",
+  "tableAccent": "#22D3EE",
+  "visualStyles": {
+    "*": {
+      "*": {
+        "background": [{ "color": { "solid": { "color": "#131720" } }, "transparency": 0 }],
+        "border": [{ "show": false }],
+        "visualHeader": [{ "foreground": { "solid": { "color": "#5B6472" } }, "background": { "solid": { "color": "#131720" } } }],
+        "title": [{ "fontColor": { "solid": { "color": "#E7EAEE" } }, "background": { "solid": { "color": "#131720" } }, "fontSize": 12, "fontFamily": "Segoe UI Semibold" }],
+        "labels": [{ "color": { "solid": { "color": "#C7CDD6" } } }],
+        "categoryAxis": [{ "labelColor": { "solid": { "color": "#5B6472" } }, "gridlineShow": false }],
+        "valueAxis": [{ "labelColor": { "solid": { "color": "#5B6472" } }, "gridlineColor": { "solid": { "color": "#242B36" } } }],
+        "legend": [{ "labelColor": { "solid": { "color": "#AEB6C2" } } }]
+      }
+    },
+    "page": {
+      "*": {
+        "background": [{ "color": { "solid": { "color": "#0B0E13" } }, "transparency": 0 }],
+        "outspace": [{ "color": { "solid": { "color": "#0B0E13" } } }]
+      }
+    }
+  }
+}
